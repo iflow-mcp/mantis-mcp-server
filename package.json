@@ -1,5 +1,5 @@
 {
-  "name": "mantis-mcp-server",
+  "name": "@iflow-mcp/mantis-mcp-server",
   "version": "0.4.8",
   "type": "module",
   "bin": {
